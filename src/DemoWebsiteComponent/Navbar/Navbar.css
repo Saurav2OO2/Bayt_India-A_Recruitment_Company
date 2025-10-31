@@ -1,0 +1,362 @@
+/* Navbar.css - Responsive, cleaned & unified */
+
+/* Font import */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap');
+
+/* Box sizing */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* ===========================
+   Base / Desktop styles
+   =========================== */
+
+.navbar {
+  background-color: #ffffff;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.08);
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 1200;
+  transition: all 0.28s ease;
+  font-family: 'Inter', system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+.navbar-container {
+  max-width: 1200px;        /* responsive container */
+  width: 100%;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 70px;
+}
+
+/* Logo */
+.navbar-logo a {
+  display: inline-block;
+  text-decoration: none;
+  color: #333;
+  transition: transform 0.6s ease-in-out, color 0.3s;
+}
+
+.navbar-logo a:hover {
+  transform: rotate(360deg);
+  color: #007bff;
+}
+
+.navbar-logo img {
+  height: 70px;
+  width: auto;
+  border-radius: 50%;
+  display: block;
+}
+
+/* Menu (desktop) */
+.navbar-menu {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+/* Items */
+.navbar-item {
+  margin: 0 20px;
+  position: relative;
+}
+
+.navbar-link {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  font-size: 16px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 2px;
+  transition: color 0.2s ease;
+  position: relative;
+}
+
+.navbar-link:hover {
+  color: #007bff;
+}
+
+/* underliner effect */
+.navbar-link::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -6px;
+  width: 0;
+  height: 2px;
+  background: #007bff;
+  transition: width 0.24s ease;
+}
+.navbar-link:hover::after { width: 100%; }
+
+/* Dropdown base */
+.dropdown-arrow { margin-left: 6px; font-size: 10px; color: #666; transition: transform .2s ease, color .2s; }
+.dropdown:hover .dropdown-arrow { transform: rotate(180deg); color: #007bff; }
+
+.dropdown-menu {
+  position: absolute;
+  top: calc(100% + 8px);
+  left: 0;
+  min-width: 220px;
+  background: #fff;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+  border-radius: 8px;
+  padding: 8px 0;
+  list-style: none;
+  margin: 0;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(-6px);
+  transition: opacity .18s ease, transform .18s ease, visibility .18s;
+  z-index: 1300;
+}
+
+.dropdown-menu li a {
+  display: block;
+  padding: 10px 16px;
+  color: #333;
+  text-decoration: none;
+  font-size: 14px;
+  transition: background .12s, padding-left .12s;
+}
+
+.dropdown-menu li a:hover {
+  background: #f8f9fa;
+  color: #007bff;
+  padding-left: 22px;
+}
+
+/* show on hover for desktop */
+@media (min-width: 769px) {
+  .dropdown:hover .dropdown-menu {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+  }
+}
+
+/* Register item (CTA) */
+.navbar-menu .register-item {
+  margin-left: 18px;
+}
+
+/* Buttons (CTA examples) */
+.btn {
+  padding: 8px 12px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.btn-secondary {
+  background: transparent;
+  color: #333;
+  border: 1px solid #ddd;
+}
+
+.btn-primary {
+  background: #007bff;
+  color: #fff;
+  border: 1px solid #007bff;
+  padding: 8px 14px;
+}
+
+/* Hamburger (hidden on desktop) */
+.navbar-toggle {
+  display: none;
+  flex-direction: column;
+  gap: 6px;
+  cursor: pointer;
+  align-items: flex-end;
+  padding: 6px;
+  background: transparent;
+  border: none;
+}
+
+.bar {
+  width: 28px;
+  height: 3px;
+  background: #333;
+  border-radius: 2px;
+  transition: transform .28s ease, opacity .2s ease;
+}
+
+/* body top spacing for fixed navbar */
+body {
+  margin: 0;
+  padding: 0;
+  margin-top: 70px;
+}
+
+/* ===========================
+   Responsive: Tablets & Mobile
+   =========================== */
+
+/* Medium screens / tablets (481px - 1024px) */
+@media screen and (max-width: 1024px) {
+  .navbar-container { padding: 0 16px; height: 68px; }
+
+  .navbar-logo img { height: 50px; }
+
+  .navbar-item { margin: 0 12px; }
+  .navbar-link { font-size: 15px; }
+}
+
+/* Small screens (<=768px) - collapse to off-canvas sidebar */
+@media screen and (max-width: 768px) {
+
+  /* container */
+  .navbar-container {
+    padding: 0 14px;
+    height: 64px;
+  }
+
+  /* show hamburger */
+  .navbar-toggle { display: flex; position: absolute; right: 14px; top: 16px; z-index: 1400; }
+
+  /* off-canvas menu (slides from left) */
+  .navbar-menu {
+    position: fixed;
+    top: 64px;                   /* sits below navbar */
+    left: 0;
+    transform: translateX(-110%); /* hidden by default */
+    width: 280px;
+    max-width: 85%;
+    height: calc(100vh - 64px);
+    background: #fff;
+    box-shadow: 2px 0 20px rgba(0,0,0,0.08);
+    padding: 18px 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    overflow-y: auto;
+    transition: transform .28s cubic-bezier(.2,.9,.3,1);
+    z-index: 1350;
+  }
+
+  /* open state controlled by .active class from JSX */
+  .navbar-menu.active {
+    transform: translateX(0);
+  }
+
+  .navbar-item {
+    margin: 8px 0;
+    width: 100%;
+  }
+
+  .navbar-link {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 8px;
+    width: 100%;
+    font-size: 15px;
+  }
+
+  /* dropdowns in mobile become stacked blocks */
+  .dropdown-menu {
+    position: static;
+    transform: none;
+    opacity: 1;
+    visibility: visible;
+    box-shadow: none;
+    background: transparent;
+    padding: 0;
+    margin: 6px 0 0 0;
+    display: none; /* hidden until opened */
+  }
+
+  .dropdown-menu li a {
+    padding: 10px 14px;
+    background: #f8f9fa;
+    margin: 6px 0;
+    border-radius: 6px;
+  }
+
+  /* allow touch/click to open dropdown: focus-within works for tap */
+  .dropdown:focus-within .dropdown-menu,
+  .dropdown.open .dropdown-menu {
+    display: block;
+  }
+
+  /* Make CTA (register) full width */
+  .navbar-menu .register-item {
+    margin: 18px auto 10px auto;
+    width: calc(100% - 24px);
+    text-align: center;
+  }
+
+  .navbar-menu .register-item .btn-primary {
+    display: block;
+    width: 100%;
+    padding: 10px 12px;
+    font-size: 15px;
+    border-radius: 8px;
+  }
+}
+
+/* Extra small phones (<=480px) - tighter spacing */
+@media screen and (max-width: 480px) {
+  .navbar-container { height: 60px; padding: 0 12px; }
+  .navbar-logo img { height: 52px; }
+  .navbar-menu { width: 240px; }
+  .navbar-link { font-size: 14px; }
+  .bar { width: 24px; }
+  body { margin-top: 60px; }
+}
+
+/* Desktop re-assertions (>=769px) to avoid leftover mobile styles */
+@media screen and (min-width: 769px) {
+  .navbar-toggle { display: none; }
+  .navbar-menu {
+    position: static !important;
+    transform: none !important;
+    display: flex !important;
+    height: auto !important;
+    width: auto !important;
+    box-shadow: none;
+    padding: 0;
+    overflow: visible;
+  }
+
+  /* push register/cta to right */
+  .navbar-menu .register-item {
+    margin-left: auto;
+  }
+}
+
+/* Hamburger -> X animation when active (toggle gets class 'active' from JSX) */
+.navbar-toggle.active .bar:nth-child(2) { opacity: 0; }
+.navbar-toggle.active .bar:nth-child(1) { transform: translateY(6px) rotate(45deg); }
+.navbar-toggle.active .bar:nth-child(3) { transform: translateY(-6px) rotate(-45deg); }
+
+/* Accessibility focus styles */
+.navbar-link:focus,
+.dropdown-menu li a:focus,
+.btn:focus {
+  outline: 3px solid rgba(0,123,255,0.15);
+  outline-offset: 2px;
+}
+
+/* small helper to avoid long items overflowing */
+.navbar-link,
+.dropdown-menu li a {
+  word-break: break-word;
+}

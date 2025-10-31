@@ -1,0 +1,1719 @@
+/* Reset and Base Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.landing-page {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', sans-serif;
+  color: #333;
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Hero Section */
+.hero-section {
+  position: relative;
+  height: 600px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  background-image: url('https://images.unsplash.com/photo-1521737711867-e3b97375f902?w=1600');
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+}
+
+.hero-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(102, 126, 234, 0.85);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-title {
+  font-size: 3.5rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
+
+.hero-subtitle {
+  font-size: 1.4rem;
+  margin-bottom: 30px;
+  font-weight: 300;
+}
+
+.cta-button {
+  background: #ff6b6b;
+  color: white;
+  border: none;
+  padding: 16px 40px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+.cta-button:hover {
+  background: #ff5252;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(0,0,0,0.3);
+}
+
+/* Section Title Styles */
+.section-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 15px;
+  color: #2d3748;
+}
+
+.section-subtitle {
+  text-align: center;
+  font-size: 1.1rem;
+  color: #718096;
+  margin-bottom: 50px;
+}
+
+/* Unique Section */
+.unique-section {
+  padding: 80px 0;
+  background: #f7fafc;
+}
+
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 30px;
+  margin-top: 40px;
+}
+
+.feature-card {
+  background: white;
+  padding: 35px 25px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.07);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.feature-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 24px rgba(0,0,0,0.15);
+}
+
+.icon-circle {
+  width: 70px;
+  height: 70px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 20px;
+  font-size: 2rem;
+}
+
+.feature-card h3 {
+  font-size: 1.3rem;
+  margin-bottom: 12px;
+  color: #2d3748;
+}
+
+.feature-card p {
+  color: #718096;
+  font-size: 0.95rem;
+}
+
+/* Advantages Section */
+.advantages-section {
+  padding: 80px 0;
+  background: white;
+}
+
+.advantages-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 35px;
+  margin-top: 50px;
+}
+
+.advantage-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  padding: 25px;
+  background: #f7fafc;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+}
+
+.advantage-item:hover {
+  background: #edf2f7;
+  transform: translateX(5px);
+}
+
+.advantage-icon {
+  font-size: 3rem;
+  min-width: 70px;
+}
+
+.advantage-content h4 {
+  font-size: 1.3rem;
+  margin-bottom: 10px;
+  color: #2d3748;
+}
+
+.advantage-content p {
+  color: #718096;
+  line-height: 1.6;
+}
+
+/* Benefits Section */
+.benefits-section {
+  padding: 80px 0;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+}
+
+.benefits-section .section-title {
+  color: white;
+}
+
+.benefits-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 30px;
+  margin-bottom: 40px;
+}
+
+.benefit-card {
+  background: rgba(255,255,255,0.15);
+  backdrop-filter: blur(10px);
+  padding: 35px 25px;
+  border-radius: 12px;
+  text-align: center;
+  border: 1px solid rgba(255,255,255,0.2);
+  transition: all 0.3s ease;
+}
+
+.benefit-card:hover {
+  background: rgba(255,255,255,0.25);
+  transform: translateY(-5px);
+}
+
+.benefit-icon {
+  font-size: 3rem;
+  margin-bottom: 20px;
+}
+
+.benefit-card h4 {
+  font-size: 1.3rem;
+  margin-bottom: 12px;
+}
+
+.benefit-card p {
+  font-size: 0.95rem;
+  opacity: 0.9;
+}
+
+.benefits-secondary-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 30px;
+}
+
+.benefit-card-secondary {
+  background: rgba(255,255,255,0.1);
+  backdrop-filter: blur(10px);
+  padding: 30px 20px;
+  border-radius: 12px;
+  text-align: center;
+  border: 1px solid rgba(255,255,255,0.15);
+  transition: all 0.3s ease;
+}
+
+.benefit-card-secondary:hover {
+  background: rgba(255,255,255,0.2);
+  transform: scale(1.03);
+}
+
+.benefit-icon-secondary {
+  font-size: 2.5rem;
+  margin-bottom: 15px;
+}
+
+.benefit-card-secondary h4 {
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+}
+
+.benefit-card-secondary p {
+  font-size: 0.9rem;
+  opacity: 0.9;
+}
+
+/* Program Details Section */
+.program-details-section {
+  padding: 80px 0;
+  background: white;
+}
+
+.program-image-wrapper {
+  max-width: 900px;
+  margin: 0 auto 40px;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.15);
+}
+
+.program-image {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.program-content {
+  max-width: 800px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.program-content h3 {
+  font-size: 2.2rem;
+  margin-bottom: 25px;
+  color: #2d3748;
+}
+
+.program-content p {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: #4a5568;
+}
+
+/* Process Section */
+.process-section {
+  padding: 80px 0;
+  background: #f7fafc;
+}
+
+.process-content {
+  display: flex;
+  align-items: center;
+  gap: 60px;
+}
+
+.process-image {
+  flex: 1;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.process-image img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.process-text {
+  flex: 1;
+}
+
+.process-text h3 {
+  font-size: 2.2rem;
+  margin-bottom: 25px;
+  color: #2d3748;
+}
+
+.process-text p {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: #4a5568;
+}
+
+/* Importance Section */
+.importance-section {
+  padding: 80px 0;
+  background: white;
+}
+
+.importance-content {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.importance-text {
+  font-size: 1.15rem;
+  line-height: 1.9;
+  color: #4a5568;
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 40px;
+}
+
+.stat-card {
+  text-align: center;
+  padding: 30px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-radius: 12px;
+  color: white;
+  transition: transform 0.3s ease;
+}
+
+.stat-card:hover {
+  transform: scale(1.05);
+}
+
+.stat-number {
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.stat-label {
+  font-size: 1.1rem;
+  opacity: 0.95;
+}
+
+/* Why Choose Section */
+.why-choose-section {
+  padding: 80px 0;
+  background: #f7fafc;
+}
+
+.why-choose-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 30px;
+  margin-top: 50px;
+}
+
+.why-card {
+  background: white;
+  padding: 35px 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.07);
+  transition: all 0.3s ease;
+  border-left: 4px solid #667eea;
+}
+
+.why-card:hover {
+  box-shadow: 0 12px 24px rgba(0,0,0,0.15);
+  transform: translateY(-5px);
+}
+
+.why-card h4 {
+  font-size: 1.3rem;
+  margin-bottom: 15px;
+  color: #2d3748;
+}
+
+.why-card p {
+  color: #718096;
+  line-height: 1.7;
+}
+
+/* Trusted Section */
+.trusted-section {
+  padding: 80px 0;
+  background: white;
+}
+
+.logos-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 30px;
+  margin-top: 50px;
+}
+
+.logo-item {
+  background: #f7fafc;
+  padding: 30px;
+  border-radius: 10px;
+  text-align: center;
+  font-weight: 600;
+  font-size: 1.2rem;
+  color: #4a5568;
+  border: 2px solid #e2e8f0;
+  transition: all 0.3s ease;
+}
+
+.logo-item:hover {
+  background: white;
+  border-color: #667eea;
+  color: #667eea;
+  transform: scale(1.05);
+}
+
+/* How It Works Section */
+.how-it-works-section {
+  padding: 80px 0;
+  background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+  color: white;
+}
+
+.how-it-works-section .section-title {
+  color: white;
+}
+
+.steps-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 30px;
+  margin: 50px 0 40px;
+}
+
+.step-card {
+  background: rgba(255,255,255,0.15);
+  backdrop-filter: blur(10px);
+  padding: 35px 25px;
+  border-radius: 12px;
+  text-align: center;
+  border: 1px solid rgba(255,255,255,0.2);
+  transition: all 0.3s ease;
+}
+
+.step-card:hover {
+  background: rgba(255,255,255,0.25);
+  transform: translateY(-5px);
+}
+
+.step-icon {
+  font-size: 3.5rem;
+  margin-bottom: 20px;
+}
+
+.step-card h4 {
+  font-size: 1.3rem;
+  margin-bottom: 12px;
+}
+
+.step-card p {
+  font-size: 0.95rem;
+  opacity: 0.9;
+}
+
+.additional-steps {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 25px;
+  margin-top: 40px;
+}
+
+.step-item {
+  background: rgba(255,255,255,0.1);
+  padding: 20px;
+  border-radius: 10px;
+  border: 1px solid rgba(255,255,255,0.15);
+  line-height: 1.6;
+}
+
+.step-item strong {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 1.1rem;
+}
+
+/* Tech Stack Section */
+/* Reset and Base Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.landing-page {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', sans-serif;
+  color: #333;
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Hero Section */
+.hero-section {
+  position: relative;
+  height: 600px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  background-image: url('https://images.unsplash.com/photo-1521737711867-e3b97375f902?w=1600');
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+}
+
+.hero-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(102, 126, 234, 0.85);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-title {
+  font-size: 3.5rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
+
+.hero-subtitle {
+  font-size: 1.4rem;
+  margin-bottom: 30px;
+  font-weight: 300;
+}
+
+.cta-button {
+  background: #ff6b6b;
+  color: white;
+  border: none;
+  padding: 16px 40px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+.cta-button:hover {
+  background: #ff5252;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(0,0,0,0.3);
+}
+
+/* Section Title Styles */
+.section-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 15px;
+  color: #2d3748;
+}
+
+.section-subtitle {
+  text-align: center;
+  font-size: 1.1rem;
+  color: #718096;
+  margin-bottom: 50px;
+}
+
+/* Unique Section */
+.unique-section {
+  padding: 80px 0;
+  background: #f7fafc;
+}
+
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 30px;
+  margin-top: 40px;
+}
+
+.feature-card {
+  background: white;
+  padding: 35px 25px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.07);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.feature-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 24px rgba(0,0,0,0.15);
+}
+
+.icon-circle {
+  width: 70px;
+  height: 70px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 20px;
+  font-size: 2rem;
+}
+
+.feature-card h3 {
+  font-size: 1.3rem;
+  margin-bottom: 12px;
+  color: #2d3748;
+}
+
+.feature-card p {
+  color: #718096;
+  font-size: 0.95rem;
+}
+
+/* Advantages Section */
+.advantages-section {
+  padding: 80px 0;
+  background: white;
+}
+
+.advantages-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 35px;
+  margin-top: 50px;
+}
+
+.advantage-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  padding: 25px;
+  background: #f7fafc;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+}
+
+.advantage-item:hover {
+  background: #edf2f7;
+  transform: translateX(5px);
+}
+
+.advantage-icon {
+  font-size: 3rem;
+  min-width: 70px;
+}
+
+.advantage-content h4 {
+  font-size: 1.3rem;
+  margin-bottom: 10px;
+  color: #2d3748;
+}
+
+.advantage-content p {
+  color: #718096;
+  line-height: 1.6;
+}
+
+/* Benefits Section */
+.benefits-section {
+  padding: 80px 0;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+}
+
+.benefits-section .section-title {
+  color: white;
+}
+
+.benefits-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 30px;
+  margin-bottom: 40px;
+}
+
+.benefit-card {
+  background: rgba(255,255,255,0.15);
+  backdrop-filter: blur(10px);
+  padding: 35px 25px;
+  border-radius: 12px;
+  text-align: center;
+  border: 1px solid rgba(255,255,255,0.2);
+  transition: all 0.3s ease;
+}
+
+.benefit-card:hover {
+  background: rgba(255,255,255,0.25);
+  transform: translateY(-5px);
+}
+
+.benefit-icon {
+  font-size: 3rem;
+  margin-bottom: 20px;
+}
+
+.benefit-card h4 {
+  font-size: 1.3rem;
+  margin-bottom: 12px;
+}
+
+.benefit-card p {
+  font-size: 0.95rem;
+  opacity: 0.9;
+}
+
+.benefits-secondary-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 30px;
+}
+
+.benefit-card-secondary {
+  background: rgba(255,255,255,0.1);
+  backdrop-filter: blur(10px);
+  padding: 30px 20px;
+  border-radius: 12px;
+  text-align: center;
+  border: 1px solid rgba(255,255,255,0.15);
+  transition: all 0.3s ease;
+}
+
+.benefit-card-secondary:hover {
+  background: rgba(255,255,255,0.2);
+  transform: scale(1.03);
+}
+
+.benefit-icon-secondary {
+  font-size: 2.5rem;
+  margin-bottom: 15px;
+}
+
+.benefit-card-secondary h4 {
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+}
+
+.benefit-card-secondary p {
+  font-size: 0.9rem;
+  opacity: 0.9;
+}
+
+/* Program Details Section */
+.program-details-section {
+  padding: 80px 0;
+  background: white;
+}
+
+.program-image-wrapper {
+  max-width: 900px;
+  margin: 0 auto 40px;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.15);
+}
+
+.program-image {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.program-content {
+  max-width: 800px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.program-content h3 {
+  font-size: 2.2rem;
+  margin-bottom: 25px;
+  color: #2d3748;
+}
+
+.program-content p {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: #4a5568;
+}
+
+/* Process Section */
+.process-section {
+  padding: 80px 0;
+  background: #f7fafc;
+}
+
+.process-content {
+  display: flex;
+  align-items: center;
+  gap: 60px;
+}
+
+.process-image {
+  flex: 1;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.process-image img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.process-text {
+  flex: 1;
+}
+
+.process-text h3 {
+  font-size: 2.2rem;
+  margin-bottom: 25px;
+  color: #2d3748;
+}
+
+.process-text p {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: #4a5568;
+}
+
+/* Importance Section */
+.importance-section {
+  padding: 80px 0;
+  background: white;
+}
+
+.importance-content {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.importance-text {
+  font-size: 1.15rem;
+  line-height: 1.9;
+  color: #4a5568;
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 40px;
+}
+
+.stat-card {
+  text-align: center;
+  padding: 30px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-radius: 12px;
+  color: white;
+  transition: transform 0.3s ease;
+}
+
+.stat-card:hover {
+  transform: scale(1.05);
+}
+
+.stat-number {
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.stat-label {
+  font-size: 1.1rem;
+  opacity: 0.95;
+}
+
+/* Why Choose Section */
+.why-choose-section {
+  padding: 80px 0;
+  background: #f7fafc;
+}
+
+.why-choose-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 30px;
+  margin-top: 50px;
+}
+
+.why-card {
+  background: white;
+  padding: 35px 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.07);
+  transition: all 0.3s ease;
+  border-left: 4px solid #667eea;
+}
+
+.why-card:hover {
+  box-shadow: 0 12px 24px rgba(0,0,0,0.15);
+  transform: translateY(-5px);
+}
+
+.why-card h4 {
+  font-size: 1.3rem;
+  margin-bottom: 15px;
+  color: #2d3748;
+}
+
+.why-card p {
+  color: #718096;
+  line-height: 1.7;
+}
+
+/* Trusted Section */
+.trusted-section {
+  padding: 80px 0;
+  background: white;
+}
+
+.logos-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 30px;
+  margin-top: 50px;
+}
+
+.logo-item {
+  background: #f7fafc;
+  padding: 30px;
+  border-radius: 10px;
+  text-align: center;
+  font-weight: 600;
+  font-size: 1.2rem;
+  color: #4a5568;
+  border: 2px solid #e2e8f0;
+  transition: all 0.3s ease;
+}
+
+.logo-item:hover {
+  background: white;
+  border-color: #667eea;
+  color: #667eea;
+  transform: scale(1.05);
+}
+
+/* How It Works Section */
+.how-it-works-section {
+  padding: 80px 0;
+  background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+  color: white;
+}
+
+.how-it-works-section .section-title {
+  color: white;
+}
+
+.steps-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 30px;
+  margin: 50px 0 40px;
+}
+
+.step-card {
+  background: rgba(255,255,255,0.15);
+  backdrop-filter: blur(10px);
+  padding: 35px 25px;
+  border-radius: 12px;
+  text-align: center;
+  border: 1px solid rgba(255,255,255,0.2);
+  transition: all 0.3s ease;
+}
+
+.step-card:hover {
+  background: rgba(255,255,255,0.25);
+  transform: translateY(-5px);
+}
+
+.step-icon {
+  font-size: 3.5rem;
+  margin-bottom: 20px;
+}
+
+.step-card h4 {
+  font-size: 1.3rem;
+  margin-bottom: 12px;
+}
+
+.step-card p {
+  font-size: 0.95rem;
+  opacity: 0.9;
+}
+
+.additional-steps {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 25px;
+  margin-top: 40px;
+}
+
+.step-item {
+  background: rgba(255,255,255,0.1);
+  padding: 20px;
+  border-radius: 10px;
+  border: 1px solid rgba(255,255,255,0.15);
+  line-height: 1.6;
+}
+
+.step-item strong {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 1.1rem;
+}
+
+/* Tech Stack Section */
+.tech-stack-section {
+  padding: 80px 0;
+  background: white;
+}
+
+.tech-images-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 35px;
+  margin-top: 50px;
+  margin-bottom: 40px;
+}
+
+.tech-image-card {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  transition: all 0.3s ease;
+}
+
+.tech-image-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.2);
+}
+
+.tech-image-card img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+}
+
+.tech-image-card h4 {
+  font-size: 1.4rem;
+  padding: 20px 20px 10px;
+  color: #2d3748;
+}
+
+.tech-image-card p {
+  padding: 0 20px 20px;
+  color: #718096;
+  font-size: 1rem;
+}
+
+.tech-additional-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+}
+
+.tech-card-small {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  transition: all 0.3s ease;
+}
+
+.tech-card-small:hover {
+  transform: scale(1.03);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.tech-card-small img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.tech-card-small h4 {
+  font-size: 1.2rem;
+  padding: 18px 18px 8px;
+  color: #2d3748;
+}
+
+.tech-card-small p {
+  padding: 0 18px 18px;
+  color: #718096;
+  font-size: 0.95rem;
+}
+
+/* Final CTA Section */
+.final-cta-section {
+  padding: 100px 0;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.cta-card {
+  text-align: center;
+  color: white;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.cta-card h2 {
+  font-size: 3rem;
+  margin-bottom: 20px;
+  font-weight: 700;
+}
+
+.cta-card p {
+  font-size: 1.3rem;
+  margin-bottom: 40px;
+  opacity: 0.95;
+}
+
+.cta-button-large {
+  background: #ff6b6b;
+  color: white;
+  border: none;
+  padding: 20px 50px;
+  font-size: 1.2rem;
+  font-weight: 600;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.3);
+}
+
+.cta-button-large:hover {
+  background: #ff5252;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(0,0,0,0.4);
+}
+
+/* ========================================
+   MEDIA QUERIES - RESPONSIVE DESIGN
+   ======================================== */
+
+/* Large Tablets and Small Desktops */
+@media (max-width: 1024px) {
+  .hero-title {
+    font-size: 2.8rem;
+  }
+  
+  .hero-subtitle {
+    font-size: 1.2rem;
+  }
+  
+  .section-title {
+    font-size: 2.2rem;
+  }
+  
+  .process-content {
+    gap: 40px;
+  }
+  
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .tech-images-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Tablets */
+@media (max-width: 768px) {
+  .hero-section {
+    height: 500px;
+  }
+  
+  .hero-title {
+    font-size: 2.2rem;
+    padding: 0 15px;
+  }
+  
+  .hero-subtitle {
+    font-size: 1.1rem;
+    padding: 0 15px;
+  }
+  
+  .cta-button {
+    padding: 14px 32px;
+    font-size: 1rem;
+  }
+  
+  .section-title {
+    font-size: 1.9rem;
+  }
+  
+  .section-subtitle {
+    font-size: 1rem;
+  }
+  
+  .unique-section,
+  .advantages-section,
+  .benefits-section,
+  .program-details-section,
+  .process-section,
+  .importance-section,
+  .why-choose-section,
+  .trusted-section,
+  .how-it-works-section,
+  .tech-stack-section {
+    padding: 60px 0;
+  }
+  
+  .features-grid {
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 25px;
+  }
+  
+  .feature-card {
+    padding: 30px 20px;
+  }
+  
+  .icon-circle {
+    width: 60px;
+    height: 60px;
+    font-size: 1.8rem;
+  }
+  
+  .feature-card h3 {
+    font-size: 1.2rem;
+  }
+  
+  .advantages-grid {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+  
+  .advantage-item {
+    padding: 20px;
+  }
+  
+  .advantage-icon {
+    font-size: 2.5rem;
+    min-width: 60px;
+  }
+  
+  .benefits-grid,
+  .benefits-secondary-grid {
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+  }
+  
+  .process-content {
+    flex-direction: column;
+    gap: 40px;
+  }
+  
+  .process-text h3,
+  .program-content h3 {
+    font-size: 1.9rem;
+  }
+  
+  .process-text p,
+  .program-content p {
+    font-size: 1rem;
+  }
+  
+  .importance-text {
+    font-size: 1.05rem;
+  }
+  
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+  }
+  
+  .stat-number {
+    font-size: 2.5rem;
+  }
+  
+  .stat-label {
+    font-size: 1rem;
+  }
+  
+  .why-choose-grid {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+  
+  .logos-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+  }
+  
+  .steps-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+  }
+  
+  .additional-steps {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  
+  .tech-images-grid {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+  
+  .tech-additional-grid {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+  
+  .cta-card h2 {
+    font-size: 2.2rem;
+  }
+  
+  .cta-card p {
+    font-size: 1.1rem;
+  }
+  
+  .cta-button-large {
+    padding: 18px 40px;
+    font-size: 1.1rem;
+  }
+}
+
+/* Mobile Devices */
+@media (max-width: 480px) {
+  .container {
+    padding: 0 15px;
+  }
+  
+  .hero-section {
+    height: 450px;
+  }
+  
+  .hero-title {
+    font-size: 1.8rem;
+    line-height: 1.3;
+  }
+  
+  .hero-subtitle {
+    font-size: 1rem;
+    line-height: 1.5;
+  }
+  
+  .cta-button {
+    padding: 12px 28px;
+    font-size: 0.95rem;
+  }
+  
+  .section-title {
+    font-size: 1.6rem;
+    line-height: 1.3;
+  }
+  
+  .section-subtitle {
+    font-size: 0.95rem;
+  }
+  
+  .unique-section,
+  .advantages-section,
+  .benefits-section,
+  .program-details-section,
+  .process-section,
+  .importance-section,
+  .why-choose-section,
+  .trusted-section,
+  .how-it-works-section,
+  .tech-stack-section,
+  .final-cta-section {
+    padding: 50px 0;
+  }
+  
+  .features-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  
+  .feature-card {
+    padding: 25px 18px;
+  }
+  
+  .icon-circle {
+    width: 55px;
+    height: 55px;
+    font-size: 1.6rem;
+    margin-bottom: 15px;
+  }
+  
+  .feature-card h3 {
+    font-size: 1.1rem;
+  }
+  
+  .feature-card p {
+    font-size: 0.9rem;
+  }
+  
+  .advantages-grid {
+    gap: 20px;
+  }
+  
+  .advantage-item {
+    flex-direction: column;
+    text-align: center;
+    padding: 20px 15px;
+  }
+  
+  .advantage-icon {
+    font-size: 2.2rem;
+    margin-bottom: 10px;
+  }
+  
+  .advantage-content h4 {
+    font-size: 1.15rem;
+  }
+  
+  .advantage-content p {
+    font-size: 0.9rem;
+  }
+  
+  .benefits-grid,
+  .benefits-secondary-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  
+  .benefit-card,
+  .benefit-card-secondary {
+    padding: 28px 20px;
+  }
+  
+  .benefit-icon {
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+  }
+  
+  .benefit-icon-secondary {
+    font-size: 2.2rem;
+  }
+  
+  .benefit-card h4,
+  .benefit-card-secondary h4 {
+    font-size: 1.15rem;
+  }
+  
+  .benefit-card p,
+  .benefit-card-secondary p {
+    font-size: 0.9rem;
+  }
+  
+  .program-image-wrapper {
+    margin-bottom: 30px;
+  }
+  
+  .program-content h3 {
+    font-size: 1.6rem;
+  }
+  
+  .program-content p {
+    font-size: 0.95rem;
+  }
+  
+  .process-content {
+    gap: 30px;
+  }
+  
+  .process-text h3 {
+    font-size: 1.6rem;
+  }
+  
+  .process-text p {
+    font-size: 0.95rem;
+  }
+  
+  .importance-text {
+    font-size: 0.95rem;
+    margin-bottom: 40px;
+  }
+  
+  .stats-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  
+  .stat-card {
+    padding: 25px;
+  }
+  
+  .stat-number {
+    font-size: 2.2rem;
+  }
+  
+  .stat-label {
+    font-size: 0.95rem;
+  }
+  
+  .why-choose-grid {
+    gap: 20px;
+  }
+  
+  .why-card {
+    padding: 28px 20px;
+  }
+  
+  .why-card h4 {
+    font-size: 1.15rem;
+  }
+  
+  .why-card p {
+    font-size: 0.9rem;
+  }
+  
+  .logos-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+  }
+  
+  .logo-item {
+    padding: 20px;
+    font-size: 1rem;
+  }
+  
+  .steps-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  
+  .step-card {
+    padding: 28px 20px;
+  }
+  
+  .step-icon {
+    font-size: 3rem;
+    margin-bottom: 15px;
+  }
+  
+  .step-card h4 {
+    font-size: 1.15rem;
+  }
+  
+  .step-card p {
+    font-size: 0.9rem;
+  }
+  
+  .step-item {
+    padding: 18px;
+  }
+  
+  .step-item strong {
+    font-size: 1rem;
+  }
+  
+  .tech-images-grid {
+    gap: 25px;
+  }
+  
+  .tech-image-card img {
+    height: 220px;
+  }
+  
+  .tech-image-card h4 {
+    font-size: 1.2rem;
+    padding: 18px 18px 8px;
+  }
+  
+  .tech-image-card p {
+    font-size: 0.9rem;
+  }
+  
+  .tech-additional-grid {
+    gap: 20px;
+  }
+  
+  .tech-card-small img {
+    height: 180px;
+  }
+  
+  .tech-card-small h4 {
+    font-size: 1.1rem;
+    padding: 15px 15px 6px;
+  }
+  
+  .tech-card-small p {
+    font-size: 0.85rem;
+    padding: 0 15px 15px;
+  }
+  
+  .final-cta-section {
+    padding: 70px 0;
+  }
+  
+  .cta-card h2 {
+    font-size: 1.8rem;
+    line-height: 1.3;
+  }
+  
+  .cta-card p {
+    font-size: 1rem;
+    margin-bottom: 30px;
+  }
+  
+  .cta-button-large {
+    padding: 16px 32px;
+    font-size: 1rem;
+    width: 100%;
+    max-width: 320px;
+  }
+}
+
+/* Extra Small Devices */
+@media (max-width: 360px) {
+  .hero-title {
+    font-size: 1.5rem;
+  }
+  
+  .hero-subtitle {
+    font-size: 0.9rem;
+  }
+  
+  .section-title {
+    font-size: 1.4rem;
+  }
+  
+  .cta-button {
+    padding: 10px 24px;
+    font-size: 0.9rem;
+  }
+  
+  .feature-card h3,
+  .advantage-content h4,
+  .benefit-card h4,
+  .why-card h4,
+  .step-card h4 {
+    font-size: 1rem;
+  }
+  
+  .stat-number {
+    font-size: 2rem;
+  }
+  
+  .cta-card h2 {
+    font-size: 1.6rem;
+  }
+  
+  .cta-button-large {
+    font-size: 0.95rem;
+    padding: 14px 28px;
+  }
+}

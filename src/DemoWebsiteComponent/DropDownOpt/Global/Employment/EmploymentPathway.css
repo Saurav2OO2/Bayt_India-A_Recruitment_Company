@@ -1,0 +1,508 @@
+/* Global Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 100%;
+  overflow-x: hidden;
+}
+
+.ep-container {
+  font-family: 'Poppins', sans-serif;
+  color: #333;
+  line-height: 1.6;
+  width: 100%;          /* full width */
+  margin: 0;            /* remove centering */
+  padding: 0 20px;      /* keep breathing space from edges */
+}
+
+/* Header Section */
+.ep-header-bg {
+  background: url('https://images.unsplash.com/photo-1504384308090-c894fdcc538d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80') 
+              no-repeat center center/cover;
+  color: white;
+  padding: 80px 20px;
+  text-align: center;
+  margin: 0;          /* no outer gap */
+  height: 60vh;
+  width: 100vw;       /* full width */
+}
+
+.ep-header-bg h1 {
+  font-size: 2.8rem;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.ep-header-bg p {
+  font-size: 1.2rem;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+/* ✅ Common section styles */
+.ep-section {
+  width: 100%;
+  max-width: 1200px; /* keeps content centered */
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+/* ------------------ */
+/* Employment Benefits */
+.ep-benefits {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px; /* smaller gap */
+}
+
+.ep-benefits ul {
+  flex: 1.2;
+  list-style: disc;
+  padding-left: 20px;
+}
+
+.ep-benefits li {
+  margin-bottom: 12px;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #333;
+}
+
+.ep-benefits img {
+  flex: 1;
+  max-width: 300px;
+  height: auto;
+  border-radius: 10px;
+}
+
+/* Stack on mobile */
+@media (max-width: 768px) {
+  .ep-benefits {
+    flex-direction: column;
+    text-align: center;
+  }
+  .ep-benefits ul {
+    text-align: left;
+    padding-left: 25px;
+  }
+}
+
+/* ------------------ */
+/* How It Works */
+.ep-how-it-works {
+  text-align: center;
+}
+
+.ep-how-list {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.ep-how-list > div {
+  flex: 1;
+  max-width: 300px;
+}
+
+.ep-how-list img {
+  width: 100%;
+  max-width: 200px;
+  margin-bottom: 15px;
+}
+
+.ep-how-list p {
+  font-size: 0.95rem;
+  line-height: 1.5;
+  color: #444;
+}
+
+/* Stack on mobile */
+@media (max-width: 768px) {
+  .ep-how-list {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+/* ------------------ */
+/* Best Service */
+.ep-best-service ul {
+  list-style: none;
+  margin: 30px 0 0;
+  padding: 0;
+}
+
+.ep-best-service li {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.ep-best-service img {
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+}
+
+.ep-best-service span {
+  font-size: 1rem;
+  color: #333;
+  line-height: 1.5;
+}
+
+/* Stack items vertically on mobile */
+@media (max-width: 768px) {
+  .ep-best-service li {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .ep-best-service img {
+    margin-bottom: 10px;
+  }
+}
+
+/* Container */
+.ep-best-service {
+  width: 100%;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.ep-best-service h2 {
+  margin-bottom: 30px;
+  font-size: 1.8rem;
+  color: #222;
+}
+
+/* Cards container */
+.ep-best-service ul {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+/* Each card */
+.ep-best-service li {
+  background: #fff;
+  border: 1px solid #eee;
+  border-radius: 10px;
+  padding: 20px;
+  flex: 1 1 300px;   /* min card size */
+  max-width: 320px; /* equal card width */
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+  transition: transform 0.2s ease;
+}
+
+.ep-best-service li:hover {
+  transform: translateY(-5px);
+}
+
+/* Image inside card */
+.ep-best-service li img {
+  width: 80px;
+  height: 80px;
+  object-fit: contain;
+  margin-bottom: 15px;
+}
+
+/* Text inside card */
+.ep-best-service li span {
+  display: block;
+  font-size: 1rem;
+  color: #444;
+  line-height: 1.5;
+}
+
+/* Responsive: stack on mobile */
+@media (max-width: 768px) {
+  .ep-best-service ul {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .ep-best-service li {
+    max-width: 100%;
+  }
+}
+
+
+/* Key Features */
+.ep-features-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+  text-align: center;
+  width: 100%;
+}
+
+.ep-features-list div {
+  background: #f9f9f9;
+  padding: 25px 15px;
+  border-radius: 12px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.ep-features-list div:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+}
+
+.ep-features-list img {
+  width: 60px;
+  margin-bottom: 15px;
+}
+
+/* Highlight Profile */
+.ep-highlight-content {
+  display: flex;
+  gap: 30px;
+  align-items: center;
+  flex-wrap: wrap;
+  width: 100%;
+}
+
+.ep-highlight-content ul {
+  flex: 1;
+  list-style: disc;
+  padding-left: 20px;
+}
+
+.ep-highlight-content li {
+  margin-bottom: 10px;
+  font-size: 1rem;
+}
+
+.ep-highlight-content img {
+  flex: 1;
+  max-width: 400px;
+  border-radius: 12px;
+  object-fit: cover;
+}
+
+/* Profile Unnoticed */
+.ep-profile-unnoticed {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  width: 100%;
+  padding: 40px 20px;
+  flex-wrap: wrap; /* allow wrapping on smaller screens */
+}
+
+.ep-profile-unnoticed .unoticed-lines {
+  flex: 1;
+}
+
+.ep-profile-unnoticed ul {
+  list-style: disc;
+  padding-left: 20px;
+}
+
+.ep-profile-unnoticed li {
+  margin-bottom: 15px;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #333;
+}
+
+.ep-profile-unnoticed .unotices {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.ep-profile-unnoticed .unotices img {
+  max-width: 400px;
+  width: 100%;
+  border-radius: 12px;
+  object-fit: contain;
+}
+
+/* Responsive - stack vertically */
+@media (max-width: 768px) {
+  .ep-profile-unnoticed {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .ep-profile-unnoticed ul {
+    text-align: left;
+    padding-left: 25px;
+  }
+
+  .ep-profile-unnoticed .unotices img {
+    max-width: 100%;
+    margin-top: 20px;
+  }
+}
+
+
+/* Stats (Full Width) */
+.ep-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 25px;
+  text-align: center;
+  background: #f1f8ff;
+  padding: 40px 20px;
+  width: 100vw;      /* full screen width */
+  margin: 0;
+  border-radius: 0;  /* edge-to-edge */
+}
+
+.ep-stats span {
+  display: block;
+  font-size: 2rem;
+  font-weight: 700;
+  color: #0072ff;
+  margin-bottom: 8px;
+}
+
+/* How It Works */
+.ep-how-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 25px;
+  text-align: center;
+  width: 100%;
+}
+
+.ep-how-list div {
+  background: #f9f9f9;
+  padding: 20px;
+  border-radius: 12px;
+  transition: transform 0.3s ease;
+}
+
+.ep-how-list div:hover {
+  transform: translateY(-5px);
+}
+
+.ep-how-list img {
+  width: 90px;
+  margin-bottom: 15px;
+}
+
+/* What You Get */
+.ep-what-you-get {
+  text-align: center;
+  width: 100%;
+}
+
+.ep-what-you-get ul {
+  list-style: circle;
+  text-align: left;
+  max-width: 700px;
+  margin: 0 auto 20px auto;
+  padding-left: 20px;
+}
+
+.ep-what-you-get img {
+  max-width: 450px;
+  width: 100%;
+  margin-top: 20px;
+  border-radius: 12px;
+}
+
+/* Activation Section */
+.ep-activation {
+  background: #f9f9f9;
+  padding: 50px 25px;
+  border-radius: 12px;
+  width: 100%;
+}
+
+.ep-activation-steps {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.ep-activation-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  justify-content: center;
+}
+
+.ep-activation-buttons button {
+  padding: 12px 20px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.ep-buy-btn {
+  background: #0072ff;
+  color: white;
+}
+
+.ep-pay-btn {
+  background: #ff9800;
+  color: white;
+}
+
+.ep-start-btn {
+  background: #4caf50;
+  color: white;
+}
+
+.ep-activation-buttons button:hover {
+  transform: translateY(-3px);
+  opacity: 0.9;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  .ep-benefits {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .ep-benefits ul {
+    text-align: left;
+    padding-left: 30px;
+  }
+
+  .ep-benefits img {
+    margin-top: 20px;
+    max-width: 300px;
+  }
+
+  .ep-highlight-content {
+    flex-direction: column;
+  }
+
+  .ep-highlight-content img {
+    max-width: 100%;
+  }
+
+  .ep-best-service ul li {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .ep-what-you-get img {
+    max-width: 100%;
+  }
+
+  .ep-header-bg h1 {
+    font-size: 2rem;
+  }
+}

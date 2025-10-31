@@ -1,0 +1,413 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100%;
+  overflow-x: hidden;
+  /* prevents horizontal scroll */
+}
+
+.education-verification {
+  font-family: "Poppins", sans-serif;
+  line-height: 1.6;
+  color: #333;
+  width: 100vw;
+  margin: 0;
+  padding: 0;
+}
+
+/* Hero */
+.hero-ev {
+  background: url("https://img.freepik.com/free-photo/open-book-graduation-cap-diploma_1232-2173.jpg") center/cover no-repeat;
+  color: #fff;
+  padding: 120px 20px;
+  text-align: center;
+}
+
+.hero-content-ev h1 {
+  font-size: 48px;
+  font-weight: 700;
+}
+
+.hero-content-ev h1 span {
+  color: #ffcc00;
+}
+
+.hero-content-ev p {
+  margin-top: 15px;
+  font-size: 18px;
+}
+
+/* Logos */
+.trusted-logos {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.logo-grid {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
+.logo-grid img {
+  max-width: 120px;
+  height: auto;
+}
+
+/* Process */
+.unique-process {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.process-grid {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.process-card {
+  flex: 1;
+  min-width: 180px;
+  max-width: 220px;
+  background: #f9f9f9;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.process-card span {
+  font-size: 28px;
+  font-weight: bold;
+  color: #0077cc;
+}
+
+/* Education Check Section */
+.education-check,
+.why-employers {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 60px 20px;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.education-check img,
+.why-employers img {
+  width: 100%;
+  max-width: 400px;
+  border-radius: 12px;
+}
+
+.education-check .text,
+.why-employers .text {
+  flex: 1;
+}
+
+/* Included Check */
+.included-check {
+  padding: 60px 20px;
+  background: #f9f9f9;
+  text-align: center;
+}
+
+.included-check h2 {
+  margin-bottom: 15px;
+}
+
+/* Stats */
+.stats-ev {
+  background: #101840;
+  color: #fff;
+  display: flex;
+  justify-content: space-around;
+  padding: 40px 20px;
+  flex-wrap: wrap;
+}
+
+.stats-ev div {
+  text-align: center;
+  margin: 10px;
+}
+
+.stats-ev h3 {
+  font-size: 28px;
+}
+
+/* Importance */
+.importance-ev {
+  padding: 60px 20px;
+}
+
+.importance-ev ul {
+  list-style: disc;
+  padding-left: 40px;
+  margin-top: 20px;
+}
+
+/* Premium */
+.premium-ev {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.premium-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 300px;
+  margin: 20px auto 0;
+}
+
+.btn-primary {
+  background: #3a3ac4;
+  color: #fff;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.btn-secondary {
+  background: #ff3366;
+  color: #fff;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.btn-tertiary {
+  background: #0077cc;
+  color: #fff;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .hero-content-ev h1 {
+    font-size: 36px;
+  }
+
+  .education-check,
+  .why-employers {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+@media (max-width: 768px) {
+  .logo-grid {
+    gap: 20px;
+  }
+
+  .process-grid {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .stats-ev {
+    flex-direction: column;
+    gap: 20px;
+  }
+}
+
+.education-verification {
+  font-family: "Poppins", sans-serif;
+  line-height: 1.6;
+  color: #333;
+  max-width: 1400px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+/* Hero */
+.hero-edu {
+  background: url("https://media.istockphoto.com/id/1394554577/photo/work-place-in-office-headset-laptop-computer-glasses-at-office-desk.jpg?s=612x612&w=0&k=20&c=F577QGg_PJMNDZlwyDicocJD8YhxaUff7SkIXkaQ_Ok=") center/cover no-repeat;
+  color: #fff;
+  padding: 100px 20px;
+  text-align: center;
+}
+
+.hero-edu h1 {
+  font-size: 48px;
+  font-weight: 700;
+}
+
+.hero-edu h1 span {
+  color: #00aaff;
+}
+
+.hero-edu p {
+  margin-top: 15px;
+  font-size: 18px;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Features */
+.edu-features {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.features-grid {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+  margin-top: 30px;
+}
+
+.feature-card {
+  flex: 1;
+  min-width: 220px;
+  max-width: 250px;
+  padding: 20px;
+  background: #f9f9f9;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Process */
+.verification-process {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+  padding: 60px 20px;
+  flex-wrap: wrap;
+}
+
+.verification-process .process-text {
+  flex: 1;
+}
+
+.verification-process .process-image img {
+  width: 100%;
+  max-width: 400px;
+  border-radius: 12px;
+}
+
+/* Why Verification */
+.why-verification {
+  background: #f9f9f9;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.why-grid {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 30px;
+  flex-wrap: wrap;
+}
+
+.why-card {
+  flex: 1;
+  min-width: 220px;
+  max-width: 280px;
+  padding: 20px;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* What You Get */
+.what-you-get-edu {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.what-you-get-edu ul {
+  list-style: none;
+  margin: 20px 0;
+  padding: 0;
+}
+
+.what-you-get-edu li {
+  margin: 10px 0;
+  font-size: 16px;
+}
+
+.what-you-get-edu img {
+  max-width: 350px;
+  margin-top: 20px;
+}
+
+/* Service Activation */
+.service-activation {
+  padding: 60px 20px;
+}
+
+.activation-container {
+  display: flex;
+  align-items: flex-start;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.activation-image img {
+  width: 100%;
+  max-width: 350px;
+  border-radius: 12px;
+}
+
+.activation-info {
+  flex: 1;
+}
+
+.activation-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 60%;
+  margin-top: 20px;
+}
+
+.btn-primary,
+.btn-secondary,
+.btn-tertiary {
+  border: none;
+  padding: 12px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  color: #fff;
+}
+
+.btn-primary {
+  background: #3a3ac4;
+}
+
+.btn-secondary {
+  background: #ff3366;
+}
+
+.btn-tertiary {
+  background: #0077cc;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+
+  .verification-process,
+  .activation-container {
+    flex-direction: column;
+    text-align: center;
+  }
+}

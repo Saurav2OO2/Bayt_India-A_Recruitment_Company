@@ -1,0 +1,200 @@
+.career-enhancement {
+  font-family: "Poppins", sans-serif;
+  line-height: 1.6;
+  color: #333;
+}
+
+/* Hero */
+.hero_1 {
+  background: url("https://specials-images.forbesimg.com/imageserve/622ba05d6a4877db53cbea15/Be-the-leader-when-all-others-are-following/960x0.jpg?fit=scale")
+    center/cover no-repeat;
+  color: #fff;
+  padding: 100px 20px;
+  text-align: center;
+}
+.hero h1 {
+  font-size: 48px;
+  font-weight: 700;
+}
+.hero h1 span {
+  color: #00aaff;
+}
+.hero p {
+  margin-top: 15px;
+  font-size: 18px;
+}
+
+/* Key Features */
+.key-features {
+  text-align: center;
+  padding: 60px 20px;
+}
+.features-grid {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+  margin-top: 30px;
+}
+.feature-card {
+  flex: 1;
+  min-width: 200px;
+  max-width: 250px;
+  padding: 20px;
+  background: #f9f9f9;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+.feature-card i {
+  font-size: 30px;
+  margin-bottom: 10px;
+  color: #3a3ac4;
+}
+
+/* Recruiter Result */
+.recruiter-result {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+  padding: 60px 80px;
+  flex-wrap: wrap;
+}
+.recruiter-result .result-text {
+  flex: 1;
+}
+.recruiter-result .result-image img {
+  width: 100%;
+  max-width: 400px;
+  border-radius: 12px;
+}
+
+/* Why Choose */
+.why-choose {
+  background: #f9f9f9;
+  padding: 60px 20px;
+  text-align: center;
+}
+.why-grid {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 30px;
+  flex-wrap: wrap;
+}
+.why-card {
+  flex: 1;
+  min-width: 200px;
+  max-width: 280px;
+  padding: 20px;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+/* Stats */
+.stats {
+  background: #101840;
+  color: #fff;
+  display: flex;
+  justify-content: space-around;
+  padding: 40px 20px;
+  flex-wrap: wrap;
+}
+.stats div {
+  text-align: center;
+  margin: 10px;
+}
+.stats h3 {
+  font-size: 24px;
+  font-weight: 700;
+}
+
+/* What You Get */
+.what-you-get-ce {
+  padding: 60px 20px;
+  text-align: center;
+}
+.what-you-get ul {
+  list-style: none;
+  margin: 20px 0;
+  padding: 0;
+}
+.what-you-get li {
+  margin: 10px 0;
+  font-size: 16px;
+}
+.what-you-get img {
+  max-width: 350px;
+  margin-top: 20px;
+}
+
+/* Service Activation */
+.service-activation {
+  padding: 60px 20px;
+}
+.activation-container {
+  display: flex;
+  align-items: flex-start;
+  gap: 40px;
+  flex-wrap: wrap;
+  padding-left: 68px;
+}
+.activation-image img {
+  width: 100%;
+  max-width: 350px;
+  border-radius: 12px;
+  /* padding-left: 50px; */
+}
+.activation-info {
+  flex: 1;
+}
+.activation-info ol {
+  margin: 20px 0;
+}
+.activation-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 50%;
+}
+.btn-primary {
+  background: #3a3ac4;
+  color: #fff;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+.btn-secondary {
+  background: #ff3366;
+  color: #fff;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+.btn-tertiary {
+  background: #0077cc;
+  color: #fff;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .recruiter-result,
+  .activation-container {
+    flex-direction: column;
+    text-align: center;
+  }
+  .stats {
+    flex-direction: column;
+  }
+  .features-grid,
+  .why-grid {
+    flex-direction: column;
+  }
+}

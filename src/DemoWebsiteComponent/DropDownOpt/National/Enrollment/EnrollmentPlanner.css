@@ -1,0 +1,355 @@
+/* Reset */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+.feature-item:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+/* Full-width container */
+.enrolment-container {
+  font-family: 'Poppins', sans-serif;
+  color: #333;
+  line-height: 1.6;
+  width: 100%;
+  padding: 0;
+  margin: 0;
+}
+
+/* Hero Section */
+.hero-section {
+  width: 100%;
+  min-height: 400px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+              url('https://images.unsplash.com/photo-1504384308090-c894fdcc538d?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80') no-repeat center center/cover;
+  color: #fff;
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.hero-section h1 {
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+  text-shadow: 2px 2px 10px rgba(0,0,0,0.5);
+}
+
+.hero-section p {
+  font-size: 1.3rem;
+  max-width: 800px;
+  text-shadow: 1px 1px 6px rgba(0,0,0,0.5);
+}
+
+/* Rank Section */
+.rank-section {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  padding: 60px 5%;
+  flex-wrap: wrap;
+  background: #f9f9f9;
+}
+
+.rank-text {
+  flex: 1 1 400px;
+}
+
+.rank-text h2 {
+  font-size: 2rem;
+  margin-bottom: 15px;
+  color: #4a90e2;
+}
+
+.rank-text p {
+  margin-bottom: 15px;
+}
+
+.rank-text ul {
+  list-style: disc;
+  padding-left: 25px;
+  color: #555;
+}
+
+.rank-img {
+  flex: 1 1 350px;
+  text-align: center;
+}
+
+.rank-img img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+  transition: transform 0.3s ease;
+}
+
+.rank-img img:hover {
+  transform: scale(1.05);
+}
+
+/* Recruiter Tips */
+.recruiter-tips {
+  padding: 50px 5%;
+  text-align: center;
+  background: #fff;
+}
+
+.recruiter-tips h2 {
+  font-size: 1.8rem;
+  margin-bottom: 25px;
+  color: #4a90e2;
+}
+
+.recruiter-tips ul {
+  list-style: disc;
+  padding-left: 20px;
+  display: inline-block;
+  text-align: left;
+}
+
+/* Benefits Section */
+.benefits {
+  padding: 60px 5%;
+  background: linear-gradient(90deg, #e0f7fa, #fff);
+}
+
+.benefits h2 {
+  font-size: 1.9rem;
+  margin-bottom: 25px;
+  color: #00796b;
+  text-align: center;
+}
+
+.benefits ul {
+  list-style: disc;
+  padding-left: 25px;
+  margin-bottom: 20px;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.benefits img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 15px;
+  display: block;
+  margin: 20px auto 0 auto;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+/* Activation Section */
+/* Activation Section */
+.activation-ep {
+  padding: 50px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.activation-ep h2 {
+  font-size: 28px;
+  margin-bottom: 30px;
+  color: #222;
+  font-weight: 600;
+}
+
+.activation-content-ep {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  max-width: 1000px;
+  width: 100%;
+  gap: 10vw;
+}
+
+.row-banaunga {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 35px;
+  margin-bottom: 20px;
+}
+
+/* Image Styling */
+.activation-img-ep img {
+  width: 280px;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* List Styling */
+.activation-content-ep ul {
+  flex: 1;
+  text-align: left;
+  font-size: 16px;
+  line-height: 1.6;
+  color: #444;
+  padding-left: 20px;
+}
+
+.activation-content-ep ul li {
+  margin-bottom: 12px;
+  position: relative;
+}
+
+/* Buttons */
+.activation-buttons-ep {
+  margin-top: 20px;
+  display: flex;
+  gap: 15px;
+}
+
+.buy-btn-ep {
+  background: #007bff; /* blue */
+  color: #fff;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.3s ease;
+}
+
+.buy-btn-ep:hover {
+  background: #0056b3;
+}
+
+.start-btn-ep {
+  background: #28a745; /* greenish */
+  color: #fff;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.3s ease;
+}
+
+.start-btn-ep:hover {
+  background: #1e7e34;
+}
+
+/* Responsive Layout */
+@media (max-width: 768px) {
+  .activation-content-ep {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .activation-img-ep img {
+    width: 100%;
+    max-width: 350px;
+    margin: 0 auto 20px;
+  }
+
+  .activation-content-ep ul {
+    text-align: center;
+    padding-left: 0;
+  }
+
+  .activation-buttons-ep {
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  .buy-btn-ep,
+  .start-btn-ep {
+    width: 100%;
+    max-width: 250px;
+  }
+}
+
+
+/* Download Section */
+.download-container {
+  width: 100%;
+  background: #fff;
+  padding: 60px 5%;
+  text-align: center;
+}
+
+.download-container h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: #4a90e2;
+}
+
+.download-container p {
+  margin-bottom: 25px;
+}
+
+.btn-group {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.download-btn img {
+  max-width: 160px;
+  height: auto;
+  border-radius: 12px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.download-btn img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+/* Media Queries */
+@media (max-width: 1024px) {
+  .rank-section, .activation-content {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .rank-text, .activation-content ul, .activation-img {
+    flex: 1 1 100%;
+  }
+
+  .activation-buttons {
+    justify-content: center;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero-section h1 {
+    font-size: 2.2rem;
+  }
+
+  .rank-text h2, .benefits h2, .activation h2, .download-container h2 {
+    font-size: 1.6rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-section h1 {
+    font-size: 1.6rem;
+  }
+
+  .activation-buttons button {
+    flex: 1 1 100%;
+  }
+
+  .btn-group {
+    flex-direction: column;
+  }
+
+  .rank-text ul, .benefits ul, .activation-content ul, .recruiter-tips ul {
+    padding-left: 15px;
+  }
+}

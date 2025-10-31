@@ -1,0 +1,162 @@
+.fp-container {
+  font-family: 'Poppins', sans-serif;
+  color: #333;
+  line-height: 1.6;
+  width: 100%;
+  overflow-x: hidden;
+}
+
+/* Header */
+.fp-header {
+  background: url("https://prowess.org.uk/wp-content/uploads/2021/08/pexels-photo-3184291.jpeg") no-repeat center/cover;
+  color: #fff;
+  text-align: center;
+  padding: 80px 20px;
+  height: 60vh;
+}
+.fp-header h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+.fp-header p {
+  font-size: 1.2rem;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+/* Sections */
+.fp-section {
+  padding: 60px 20px;
+  max-width: 1200px;
+  margin: auto;
+}
+.fp-section h2 {
+  text-align: center;
+  font-size: 1.8rem;
+  margin-bottom: 30px;
+  color: #003366;
+}
+
+.fp-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+}
+
+/* Grid */
+.fp-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 20px;
+  text-align: center;
+}
+.fp-card {
+  background: #fff;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+.fp-card img {
+  max-width: 80px;
+  margin-bottom: 15px;
+}
+
+/* Split Layout */
+.fp-split {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+.fp-split img {
+  max-width: 300px;
+}
+
+/* Chances Section */
+.fp-chances {
+  display: flex;
+  gap: 40px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.fp-chances .fp-text {
+  flex: 1;
+}
+.fp-chances img {
+  width: 300px;
+  border-radius: 10px;
+}
+
+/* Best Service */
+.fp-best-service ul {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+.fp-best-service li {
+  background: #f9f9f9;
+  padding: 15px;
+  border-radius: 8px;
+  max-width: 280px;
+  text-align: center;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+/* What You Get */
+.fp-what-you-get ul {
+  list-style: disc;
+  max-width: 700px;
+  margin: auto;
+  padding-left: 20px;
+}
+
+/* CTA Buttons */
+.fp-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.fp-buttons .btn-primary {
+  background: #ff7a00; /* Orange */
+  color: #fff;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+.fp-buttons .btn-primary:hover {
+  background: #e56a00;
+}
+
+.fp-buttons .btn-secondary {
+  background: #d62828; /* Red button for offers */
+  color: #fff;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+.fp-buttons .btn-secondary:hover {
+  background: #b51f1f;
+}
+
+.fp-buttons .btn-outline {
+  background: transparent;
+  color: #0077cc; /* Blue */
+  border: 2px solid #0077cc;
+  padding: 12px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+.fp-buttons .btn-outline:hover {
+  background: #0077cc;
+  color: #fff;
+}
