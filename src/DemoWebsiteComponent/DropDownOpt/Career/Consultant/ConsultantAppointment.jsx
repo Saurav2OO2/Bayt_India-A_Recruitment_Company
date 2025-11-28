@@ -206,7 +206,7 @@ const ConsultantAppointment = () => {
                             Staying focused and motivated are key ingredients in the recipe for success. Any career quiz worth its salt will help you narrow down to jobs you would be truly motivated to work in. Jobs that you are almost 100% sure you won’t end up hating
                         </p>
                         <div className="sm-activation-buttons">
-                            <button className="sm-btn-primary">Appoint My Consultant Now! ₹78,999 </button>
+                            <button className="sm-btn-primary">Appoint My Consultant Now! ₹67,898 </button>
                             <button className="sm-btn-secondary" onClick={() => setShowPaymentPage(true)}>Click Here to Start Service</button>
                         </div>
                     </div>

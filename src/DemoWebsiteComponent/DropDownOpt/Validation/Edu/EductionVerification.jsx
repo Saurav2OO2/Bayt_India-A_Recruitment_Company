@@ -190,7 +190,7 @@ const EducationVerification = () => {
                         </ol>
 
                         <div className="activation-buttons">
-                            <button className="btn-primary">Buy Verification ₹37,974</button>
+                            <button className="btn-primary">Buy Verification ₹18,764</button>
                             <button className="btn-tertiary" onClick={() => setShowPaymentPage(true)}>
                                 Click Here to Start Service
                             </button>

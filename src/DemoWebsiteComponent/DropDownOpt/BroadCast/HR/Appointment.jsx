@@ -173,7 +173,7 @@ const Appointment = () => {
                             </li>
                         </ol>
                         <div className="sm-activation-buttons">
-                            <button className="sm-btn-primary">Activate My Service Now! ₹1,25,000</button>
+                            <button className="sm-btn-primary">Activate My Service Now! ₹25,476</button>
                             <button className="sm-btn-secondary" onClick={() => setShowPaymentPage(true)}>Click Here to Start Service</button>
                         </div>
                     </div>

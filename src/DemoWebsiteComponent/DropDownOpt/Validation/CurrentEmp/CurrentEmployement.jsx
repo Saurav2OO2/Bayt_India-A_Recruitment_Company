@@ -314,7 +314,7 @@ const CurrentEmployement = () => {
                         </ol>
 
                         <div className="activation-buttons">
-                            <button className="btn-primary">Buy Verification ₹58,983</button>
+                            <button className="btn-primary">Buy Verification ₹12,998</button>
                             <button className="btn-tertiary" onClick={() => setShowPaymentPage(true)}>
                                 Click Here to Start Service
                             </button>

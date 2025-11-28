@@ -213,7 +213,7 @@ const SocialMediaNew = () => {
                             </li>
                         </ol>
                         <div className="sm-activation-buttons">
-                            <button className="sm-btn-primary">Activate My Service Now! ₹58,998</button>
+                            <button className="sm-btn-primary">Activate My Service Now! ₹22,764</button>
                             <button className="sm-btn-secondary" onClick={() => setShowPaymentPage(true)}>Click Here to Start Service</button>
                         </div>
                     </div>

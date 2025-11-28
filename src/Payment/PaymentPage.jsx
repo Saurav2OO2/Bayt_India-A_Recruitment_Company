@@ -39,24 +39,6 @@ const PaymentPage = ({ onBack }) => {
             </div>
             <h3>Scan QR to pay via any UPI App (Gpay / Phonpe / Paytm)</h3>
           </div>
-
-          {/* Card Payment Section */}
-          <div className="payment-method card-method">
-            <div className="card-section">
-              <div className="cards-display">
-                <div className="card visa-card">
-                  <div className="card-logo">VISA</div>
-                  <div className="card-number">•••• •••• •••• 1234</div>
-                </div>
-                <div className="card master-card">
-                  <div className="card-logo">MC</div>
-                  <div className="card-number">•••• •••• •••• 5678</div>
-                </div>
-              </div>
-            </div>
-            <h3>Pay via Debit / Credit Card</h3>
-            <button className="card-button">Click Here to Proceed</button>
-          </div>
         </div>
 
         {/* Trusted Companies Section */}

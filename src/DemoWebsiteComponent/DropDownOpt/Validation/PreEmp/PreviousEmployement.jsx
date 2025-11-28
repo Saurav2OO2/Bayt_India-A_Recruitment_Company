@@ -161,7 +161,7 @@ const PreviousEmployement = () => {
                         </ol>
 
                         <div className="activation-buttons">
-                            <button className="btn-primary">Buy Verification ₹72,368</button>
+                            <button className="btn-primary">Buy Verification ₹18,999</button>
                             <button className="btn-tertiary" onClick={() => setShowPaymentPage(true)}>
                                 Click Here to Start Service
                             </button>

@@ -160,7 +160,7 @@ const Portfolio = () => {
                             <li>Professional recommendations</li>
                         </ol>
                         <div className="sm-activation-buttons">
-                            <button className="sm-btn-primary">Buy Now! ₹89,999</button>
+                            <button className="sm-btn-primary">Buy Now! ₹76,498</button>
                             <button className="sm-btn-secondary" onClick={() => setShowPaymentPage(true)}>Click Here to Start Service</button>
                         </div>
                     </div>

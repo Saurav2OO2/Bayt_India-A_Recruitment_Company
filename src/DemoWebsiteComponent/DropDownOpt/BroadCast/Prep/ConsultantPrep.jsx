@@ -227,7 +227,7 @@ const ConsultantPrep = () => {
                             This is basically what a career coach or counselor does. He or she helps you match your knowledge to a role. A simple career quiz can also help you with the same. The results of the quiz will show you what you can do best with your educational background.
                         </p>
                         <div className="sm-activation-buttons">
-                            <button className="sm-btn-primary">Start Service Now! ₹2,50,000</button>
+                            <button className="sm-btn-primary">Start Service Now! ₹98,999</button>
                             <button className="sm-btn-secondary" onClick={() => setShowPaymentPage(true)}>Click Here to Start Service</button>
                         </div>
                     </div>

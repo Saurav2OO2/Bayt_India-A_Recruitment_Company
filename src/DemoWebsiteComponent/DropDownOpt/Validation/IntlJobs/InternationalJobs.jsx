@@ -180,7 +180,7 @@ const InternationalJobs = () => {
                         </p>
 
                         <div className="activation-buttons">
-                            <button className="btn-primary">Ask Your Consultant to Proceed</button>
+                            <button className="btn-primary">Ask Your Consultant to Proceed @ ₹88,654</button>
                             <button className="btn-tertiary" onClick={() => setShowPaymentPage(true)}>
                                 Click Here to Start Service
                             </button>
@@ -218,7 +218,7 @@ const InternationalJobs = () => {
                         </p>
 
                         <div className="activation-buttons">
-                            <button className="btn-primary">Ask Your Consultant to Proceed</button>
+                            <button className="btn-primary">Ask Your Consultant to Proceed @ ₹88,654</button>
                             <button className="btn-tertiary" onClick={() => setShowPaymentPage(true)}>
                                 Click Here to Start Service
                             </button>
