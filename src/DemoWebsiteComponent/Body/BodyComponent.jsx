@@ -85,7 +85,7 @@ const BodyComponent = () => {
             </div>
 
             <div className="why-us">
-                <h2><i>Why The Bayt Ind?</i></h2>
+                <h2><i>Why Theladders Ind?</i></h2>
             </div>
 
             {/* Card Componet */}
@@ -139,7 +139,7 @@ const BodyComponent = () => {
                 </div>
             </div>
 
-            <h2 id="career-builder"><i>The Bayt Ind Premium Membership Benefits</i></h2>
+            <h2 id="career-builder"><i>Theladders Ind Premium Membership Benefits</i></h2>
             <div className="membership">
                 <div className="sub-card">
                     <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRw3XRJfiD64eIQe2qZRsAlAWHPCewx5_ALA&s" alt="" />
@@ -218,7 +218,7 @@ const BodyComponent = () => {
                 </div>
             </div>
 
-            <h2 id="benefit-creer-builder">Benefit from The Bays Ind</h2>
+            <h2 id="benefit-creer-builder">Benefit from Theladders Ind</h2>
 
             <div className="job-seeker">
                 <div className="employee-card">
@@ -343,7 +343,7 @@ const BodyComponent = () => {
                     {/* Card 1 */}
                     <div className="client-card">
                         <p>
-                            The Bayt Ind is Tough to Beat! I have used Bayt Ind for
+                            Theladders Ind is Tough to Beat! I have used Theladders Ind for
                             many years as an employer looking to hire and also as someone looking
                             for a new job. It definitely made it easier for us to approach the
                             hiring process with a sense of confidence.
@@ -366,7 +366,7 @@ const BodyComponent = () => {
                     <div className="client-card">
                         <p>
                             I have been recruiting for the past 5 years and almost all the time if
-                            there is one job portal that I go to it is Bayt Ind. It is the
+                            there is one job portal that I go to it is Theladders Ind. It is the
                             best job portal that a recruiter would require when they hire for any
                             needs within the business zone.
                         </p>
@@ -388,7 +388,7 @@ const BodyComponent = () => {
                     <div className="client-card">
                         <p>
                             Since I work for a company that hires resources in the United States, I
-                            mostly depend upon Bayt Ind for all my technical hiring needs.
+                            mostly depend upon Theladders Ind for all my technical hiring needs.
                             It has many unique features and has established better standards compared
                             to rival job boards.
                         </p>

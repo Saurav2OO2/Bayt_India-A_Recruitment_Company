@@ -13,7 +13,7 @@ const Refund = () => {
             <section className="refund-hero">
                 <div className="sm-hero-content">
                     <h1>Refund Policy</h1>
-                    <h3>The Bayt Ind</h3>
+                    <h3>Theladders Ind</h3>
                 </div>
             </section>
 
@@ -34,7 +34,7 @@ const Refund = () => {
                             Via Chat support on website (careerbuilderind.com) or application (Career Builder Ind   For Recruiter) during business hours (Mon-Sat: 10am-6pm).
                         </li>
                         <li>
-                            Via E-mail: support@theBayt.com
+                            Via E-mail: support@Theladders.com
                         </li>
                     </ol>
                     <ol>
@@ -115,7 +115,7 @@ const Refund = () => {
                     <div style={{ textAlign: 'left' }}>
                         <ol>
                             <p>
-                                <b>In what cases</b>The Bayt Ind <b>is not liable for any replacements/recovery/liability?</b>
+                                <b>In what cases</b>Theladders Ind <b>is not liable for any replacements/recovery/liability?</b>
                             </p>
                             <br />
                             <li>
@@ -134,7 +134,7 @@ const Refund = () => {
 
                         <br />
 
-                        <p><b>What is</b>The Bayt Ind <b>Blacklisting Policy</b></p>
+                        <p><b>What is</b>Theladders Ind <b>Blacklisting Policy</b></p>
                         <p>Any company which falls under the following categories is considered blacklisted:</p>
                         <br />
                         <ul>
@@ -180,7 +180,7 @@ const Refund = () => {
                             </li>
 
                             <br />
-                            <p><b>When you purchase a plan from</b>The Bayt Ind you automatically agree with the statements listed above and the refund policy.</p>
+                            <p><b>When you purchase a plan from</b>Theladders ind you automatically agree with the statements listed above and the refund policy.</p>
                         </ul>
 
                         <h2>For Jobseeker ( Premium Service )
@@ -223,7 +223,7 @@ const Refund = () => {
 
                         <br />
 
-                        <p><b>When you purchase the plan from</b> <i>The Bayt Ind</i> you automatically agree with the </p>
+                        <p><b>When you purchase the plan from</b> <i>Theladders Ind</i> you automatically agree with the </p>
                         <p>All disputes that cannot be settled amicably are subject to the legal jurisdiction of District Court Gurgaon, Haryana (India).</p>
                     </div>
                 </div>

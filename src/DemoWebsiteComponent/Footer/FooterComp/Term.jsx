@@ -13,7 +13,7 @@ const Term = () => {
             <section className="term-hero">
                 <div className="sm-hero-content">
                     <h1>Terms & Use</h1>
-                    <h3>The Bayt Ind</h3>
+                    <h3>Theladders Ind</h3>
                 </div>
             </section>
 

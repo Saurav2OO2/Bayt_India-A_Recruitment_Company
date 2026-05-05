@@ -28,9 +28,8 @@ const Navbar = () => {
       <div className="navbar-container">
         {/* Logo */}
         <div className="navbar-logo">
-          {/* ⚠️ Updated: use 'to' instead of 'href' */}
           <Link to="/">
-            <img src="https://play-lh.googleusercontent.com/Lcxfpp51egz8H8wbqsCAoQtqfdh4yAyJBsXeVQQLHV4uNOjXwm02K6kZSZkC6rDDvCt2SbSrvCA4F-uiauaEv4s" />
+            <img src="favicon.svg" />
           </Link>
         </div>
 

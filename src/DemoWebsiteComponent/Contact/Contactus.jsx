@@ -96,14 +96,14 @@ const Contactus = () => {
                 <div className="info-card">
                     <h3>Questions? Issues?</h3>
                     <p>Contact Product Support anytime by emailing:</p>
-                    <a href="mailto:service@baytind.com">Service@baytind.com</a>
+                    <a href="mailto:service@theladdersind.com">Service@theladdersind.com</a>
                     <p>+91 7742636173</p>
                 </div>
 
                 <div className="info-card">
                     <h3>Service Related Complaints</h3>
                     <p>Contact Grievances Support anytime by emailing:</p>
-                    <a href="mailto:support@baytind.com">Support@baytind.com</a>
+                    <a href="mailto:support@theladdersind.com">Support@theladdersind.com</a>
                     <p>+91 7742636173</p>
                 </div>
 

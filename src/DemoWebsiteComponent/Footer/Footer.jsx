@@ -38,10 +38,10 @@ const Footer = () => {
                     {/* Logo and Description Section */}
                     <div className="footer-section footer-brand">
                         <div className="logo">
-                            <h2>The Bayt Ind</h2>
+                            <h2>Theladders Ind</h2>
                         </div>
                         <p className="brand-description">
-                            The Bayt Ind is dedicated to bringing you in-depth advice across
+                            Theladders Ind is dedicated to bringing you in-depth advice across
                             industries and covers all aspects of our quickly evolving workplace.
                             Everything the modern professional needs to know is available at a click
                             and new articles appear daily. Check out the latest news – or choose from
@@ -92,20 +92,17 @@ const Footer = () => {
                 {/* Copyright Section */}
                 <div className="footer-bottom">
                     <div className="copyright">
-                        <p>&copy; 2024 The Bayt Ind. All rights reserved.</p>
+                        <p>&copy; 2024 Theladders Ind. All rights reserved.</p>
                     </div>
                     <div className="social-links">
-                        <a href="https://www.facebook.com/Baytcom/" aria-label="Facebook">
+                        <a href="https://www.facebook.com/LaddersHQ" aria-label="Facebook">
                             <div><FaFacebook /></div>
                         </a>
-                        <a href="https://x.com/baytjobs" aria-label="Twitter">
+                        <a href="https://x.com/LaddersHQ" aria-label="Twitter">
                             <div><FaTwitter /></div>
                         </a>
-                        <a href="https://www.linkedin.com/company/bayt.com/" aria-label="LinkedIn">
+                        <a href="https://www.linkedin.com/company/ladders/" aria-label="LinkedIn">
                             <div><FaLinkedin /></div>
-                        </a>
-                        <a href="https://www.instagram.com/baytcom/?hl=en" aria-label="Instagram">
-                            <div><FaInstagram /></div>
                         </a>
                     </div>
                 </div>
